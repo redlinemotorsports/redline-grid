@@ -126,3 +126,13 @@
  .engineering-hero .briefing-intro{max-width:92%;font-size:11px!important}
  .engineering-hero::before{width:42%;opacity:.28}
 }
+
+
+/* Match the condensed Newsroom display typography. */
+.engineering-hero h2{
+ font-family:"Barlow Condensed",Manrope,sans-serif!important;
+ font-weight:800!important;
+ letter-spacing:-.015em!important;
+ text-transform:uppercase!important;
+}
+.engineering-hero h2 em{font-family:inherit!important}
