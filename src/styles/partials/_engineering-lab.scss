@@ -136,3 +136,10 @@
  text-transform:uppercase!important;
 }
 .engineering-hero h2 em{font-family:inherit!important}
+
+
+/* Tighten the title's left inset to match the Newsroom masthead alignment. */
+.engineering-hero{padding-left:16px!important}
+.engineering-hero-copy{margin:0!important;padding:0!important}
+.engineering-hero h2{margin-left:0!important;padding-left:0!important;text-indent:0!important}
+@media(max-width:600px){.engineering-hero{padding-left:15px!important}}
