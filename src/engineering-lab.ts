@@ -27,15 +27,6 @@ type Race = {
   Results?: any[];
 };
 
-type LegacyBridge = {
-  nowY: number;
-  jget: (path: string) => Promise<any>;
-};
-
-declare global {
-  interface Window { RedlineLegacy?: LegacyBridge; }
-}
-
 const $ = <T extends HTMLElement>(id: string): T | null => document.getElementById(id) as T | null;
 const root = $("v-engineering");
 if (!root) throw new Error("Engineering Lab root is unavailable.");
@@ -43,7 +34,7 @@ if (!root) throw new Error("Engineering Lab root is unavailable.");
 const seasonSelect = $("engSeason") as HTMLSelectElement | null;
 const driverSelect = $("engDriver") as HTMLSelectElement | null;
 const status = $("engAnalysisStatus");
-const legacy = window.RedlineLegacy;
+const legacy = (window as any).RedlineLegacy as { nowY: number; jget: (path: string) => Promise<any> } | undefined;
 let currentDrivers: Driver[] = [];
 let currentRaces: Race[] = [];
 let requestToken = 0;
