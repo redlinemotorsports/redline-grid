@@ -1,5 +1,3 @@
-import { escapeHtml } from "./utils/html";
-
 type Driver = {
   id: string;
   name: string;
